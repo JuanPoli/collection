@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="scratch" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/scratch" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/scratch" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Unit filename="cpp/ansi_string.cpp" />
+		<Unit filename="cpp/associative_container.cpp" />
+		<Unit filename="cpp/collection.cpp" />
+		<Unit filename="cpp/collections.cpp" />
+		<Unit filename="cpp/generative_reader.cpp" />
+		<Unit filename="cpp/project_resources.cpp" />
+		<Unit filename="cpp/reader_plain.cpp" />
+		<Unit filename="cpp/set.cpp" />
+		<Unit filename="cpp/text_analizer.cpp" />
+		<Unit filename="cpp/text_rule.cpp" />
+		<Unit filename="cpp/word_plain.cpp" />
+		<Unit filename="h/ansi_string.h" />
+		<Unit filename="h/associative_container.h" />
+		<Unit filename="h/collection.h" />
+		<Unit filename="h/collections.h" />
+		<Unit filename="h/generative_header.h" />
+		<Unit filename="h/project_resources.h" />
+		<Unit filename="h/reader_plain.h" />
+		<Unit filename="h/set.h" />
+		<Unit filename="h/text_analizer.h" />
+		<Unit filename="h/text_rule.h" />
+		<Unit filename="h/word_plain.h" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<code_completion />
+			<envvars />
+			<debugger />
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
